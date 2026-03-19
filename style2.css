@@ -1,0 +1,15 @@
+h1{
+    color:aqua
+}
+a{
+    color:bisque
+}
+a:hover{
+    color:blueviolet
+}
+ul li:nth-child(2){
+    background-color: bisque;
+}
+a::after{
+    content:"*";
+}
